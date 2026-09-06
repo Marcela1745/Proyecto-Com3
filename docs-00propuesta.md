@@ -5,8 +5,6 @@ CorrerMas, Sistema de Recomendacion de Maratones
 Maratones y Carreras de Running. Elegimos este dominio porque uno de los integrantes practica este deporte asi que contamos con buena informacion para crear el sistema.
 ## Problema que resuelve
 Trata de un sistema que permitira a los corredores de distintos niveles encontrar competencias adecuadas segun distancias (5k, 7k,10k,21k,42k), tipo de terreno y localidad.
-¿Qué necesidad real tiene el usuario?
-
 ## Usuario objetivo
 ( Corredor amateur de 25 a 45 años que busca planificar su calendario de carreras del año y necesita filtrar competencias por distancia y ciudad.)
 ## 5 funcionalidades iniciales
@@ -16,7 +14,7 @@ Trata de un sistema que permitira a los corredores de distintos niveles encontra
 4. Ver competencias relacionadas por provincia/ubicación
 5. Ver Top N maratones mejor valoradas por los corredores
 
-## Ejemplo de interacción (boceto de consola)
+## Ejemplo (boceto de consola)
 === SISTEMA DE RECOMENDACIÓN DE MARATONES ===
 1. Buscar maratón
 2. Listar maratones
