@@ -1,0 +1,13 @@
+[
+  {"nombre": "Maratón Internacional de Buenos Aires", "distancia": "42k", "ciudad": "CABA", "rating": 4.9, "anio": 2026},
+  {"nombre": "Media Maratón de Buenos Aires", "distancia": "21k", "ciudad": "CABA", "rating": 4.8, "anio": 2026},
+  {"nombre": "Maratón Nocturna de Mendoza", "distancia": "10k", "ciudad": "Mendoza", "rating": 4.5, "anio": 2026},
+  {"nombre": "21K de Córdoba", "distancia": "21k", "ciudad": "Córdoba", "rating": 4.6, "anio": 2026},
+  {"nombre": "Carrera UnAB 5K", "distancia": "5k", "ciudad": "Almirante Brown", "rating": 4.7, "anio": 2026},
+  {"nombre": "Maratón del Desierto", "distancia": "15k", "ciudad": "Pinamar", "rating": 4.3, "anio": 2026},
+  {"nombre": "42K Rosario", "distancia": "42k", "ciudad": "Rosario", "rating": 4.4, "anio": 2026},
+  {"nombre": "Ultra Trail Bariloche", "distancia": "50k", "ciudad": "Bariloche", "rating": 4.9, "anio": 2026},
+  {"nombre": "10K San Silvestre", "distancia": "10k", "ciudad": "CABA", "rating": 4.2, "anio": 2026},
+  {"nombre": "Media Maratón de Mar del Plata", "distancia": "21k", "ciudad": "Mar del Plata", "rating": 4.7, "anio": 2026},
+  {"nombre": "Eco Cross Parque Pereyra", "distancia": "23k", "ciudad": "La Plata", "rating": 4.6, "anio": 2026}
+]
