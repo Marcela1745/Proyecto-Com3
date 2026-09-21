@@ -4,7 +4,6 @@ Sistema de consola para buscar, listar y filtrar competencias y maratones según
 
 ## Integrantes
 - Rivera Marcela
-- Gonzalez Daniela
 
 ## Cómo ejecutar
 1. Clonar el repositorio.
