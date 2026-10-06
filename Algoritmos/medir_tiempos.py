@@ -8,9 +8,15 @@ sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
 
 from TP01modeloMaraton import Maraton
 from estructuras.arbolbinario import ArbolBST
+from estructuras.avl import AVL 
 
 def cargar_datos():
-    with open("Maraton.json", "r", encoding="utf-8") as f:
+    # Intenta cargar desde la carpeta raíz o la carpeta actual
+    ruta_json = "Maraton.json"
+    if not os.path.exists(ruta_json):
+        ruta_json = os.path.join(os.path.dirname(__file__), "..", "Maraton.json")
+        
+    with open(ruta_json, "r", encoding="utf-8") as f:
         datos = json.load(f)
     maratones = []
     for d in datos:
@@ -51,14 +57,21 @@ def medir_arbol(arbol, nombre):
     fin = time.time()
     return (fin - inicio) * 1000
 
+# 4. Búsqueda en Árbol AVL
+def medir_avl(arbol_avl, nombre):
+    inicio = time.time()
+    arbol_avl.buscar(nombre.lower(), clave=lambda e: e.nombre.lower())
+    fin = time.time()
+    return (fin - inicio) * 1000
+
 def main():
     datos_base = cargar_datos()
     nombre_a_buscar = "maratón de buenos aires"
     
     tamanios = [11, 100, 1000, 5000]
     
-    print(f"{'Tamaño (N)':<12} | {'Secuencial (ms)':<18} | {'Binaria (ms)':<15} | {'Árbol BST (ms)':<15}")
-    print("-" * 68)
+    print(f"{'Tamaño (N)':<10} | {'Secuencial (ms)':<15} | {'Binaria (ms)':<13} | {'BST (ms)':<12} | {'AVL (ms)':<12}")
+    print("-" * 75)
     
     for n in tamanios:
         multiplicador = (n // len(datos_base)) + 1
@@ -66,15 +79,22 @@ def main():
         
         lista_ordenada = sorted(datos_grandes, key=lambda e: e.nombre.lower())
         
-        arbol = ArbolBST()
+        # Carga en BST
+        arbol_bst = ArbolBST()
         for e in datos_grandes:
-            arbol.insertar(e, clave=lambda e: e.nombre.lower())
+            arbol_bst.insertar(e, clave=lambda e: e.nombre.lower())
+            
+        # Carga en AVL
+        arbol_avl = AVL()
+        for e in datos_grandes:
+            arbol_avl.insertar(e, clave=lambda e: e.nombre.lower())
             
         t_secuencial = medir_secuencial(datos_grandes, nombre_a_buscar)
         t_binaria = medir_binaria(lista_ordenada, nombre_a_buscar)
-        t_arbol = medir_arbol(arbol, nombre_a_buscar)
+        t_bst = medir_arbol(arbol_bst, nombre_a_buscar)
+        t_avl = medir_avl(arbol_avl, nombre_a_buscar)
         
-        print(f"{n:<12} | {t_secuencial:<18.6f} | {t_binaria:<15.6f} | {t_arbol:<15.6f}")
+        print(f"{n:<10} | {t_secuencial:<15.6f} | {t_binaria:<13.6f} | {t_bst:<12.6f} | {t_avl:<12.6f}")
 
 if __name__ == "__main__":
     main()
