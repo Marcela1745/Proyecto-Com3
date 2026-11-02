@@ -1,13 +1,330 @@
 [
-  {"nombre": "Maratón Internacional de Buenos Aires", "distancia": "42k", "ciudad": "CABA", "rating": 4.9, "anio": 2026},
-  {"nombre": "Media Maratón de Buenos Aires", "distancia": "21k", "ciudad": "CABA", "rating": 4.8, "anio": 2026},
-  {"nombre": "Maratón Nocturna de Mendoza", "distancia": "10k", "ciudad": "Mendoza", "rating": 4.5, "anio": 2026},
-  {"nombre": "21K de Córdoba", "distancia": "21k", "ciudad": "Córdoba", "rating": 4.6, "anio": 2026},
-  {"nombre": "Carrera UnAB 5K", "distancia": "5k", "ciudad": "Almirante Brown", "rating": 4.7, "anio": 2026},
-  {"nombre": "Maratón del Desierto", "distancia": "15k", "ciudad": "Pinamar", "rating": 4.3, "anio": 2026},
-  {"nombre": "42K Rosario", "distancia": "42k", "ciudad": "Rosario", "rating": 4.4, "anio": 2026},
-  {"nombre": "Ultra Trail Bariloche", "distancia": "50k", "ciudad": "Bariloche", "rating": 4.9, "anio": 2026},
-  {"nombre": "10K San Silvestre", "distancia": "10k", "ciudad": "CABA", "rating": 4.2, "anio": 2026},
-  {"nombre": "Media Maratón de Mar del Plata", "distancia": "21k", "ciudad": "Mar del Plata", "rating": 4.7, "anio": 2026},
-  {"nombre": "Eco Cross Parque Pereyra", "distancia": "23k", "ciudad": "La Plata", "rating": 4.6, "anio": 2026}
+  {
+    "nombre": "Maratón Internacional de Buenos Aires",
+    "distancia": "42k",
+    "ciudad": "CABA",
+    "rating": 4.9,
+    "anio": 2026,
+    "fecha": "20-09-2026"
+  },
+  {
+    "nombre": "Media Maratón de Buenos Aires",
+    "distancia": "21k",
+    "ciudad": "CABA",
+    "rating": 4.8,
+    "anio": 2026,
+    "fecha": "23-08-2026"
+  },
+  {
+    "nombre": "10K San Silvestre",
+    "distancia": "10k",
+    "ciudad": "CABA",
+    "rating": 4.2,
+    "anio": 2026,
+    "fecha": "31-12-2026"
+  },
+  {
+    "nombre": "Fiestas Mayas Saucony",
+    "distancia": "10k",
+    "ciudad": "CABA",
+    "rating": 4.7,
+    "anio": 2026,
+    "fecha": "25-05-2026"
+  },
+  {
+    "nombre": "Maratón Internacional de Mar del Plata",
+    "distancia": "42k",
+    "ciudad": "Mar del Plata (Buenos Aires)",
+    "rating": 4.8,
+    "anio": 2026,
+    "fecha": "15-11-2026"
+  },
+  {
+    "nombre": "Eco Cross Parque Pereyra",
+    "distancia": "23k",
+    "ciudad": "La Plata (Buenos Aires)",
+    "rating": 4.6,
+    "anio": 2026,
+    "fecha": "12-07-2026"
+  },
+  {
+    "nombre": "Carrera UnAB 5K",
+    "distancia": "5k",
+    "ciudad": "Almirante Brown (Buenos Aires)",
+    "rating": 4.7,
+    "anio": 2026,
+    "fecha": "04-10-2026"
+  },
+  {
+    "nombre": "Maratón del Desierto",
+    "distancia": "15k",
+    "ciudad": "Pinamar (Buenos Aires)",
+    "rating": 4.3,
+    "anio": 2026,
+    "fecha": "14-02-2026"
+  },
+  {
+    "nombre": "Maratón Internacional de Mendoza",
+    "distancia": "42k",
+    "ciudad": "Mendoza",
+    "rating": 4.7,
+    "anio": 2026,
+    "fecha": "26-04-2026"
+  },
+  {
+    "nombre": "Villavicencio Ultra Trail",
+    "distancia": "50k",
+    "ciudad": "Las Heras (Mendoza)",
+    "rating": 4.8,
+    "anio": 2026,
+    "fecha": "07-11-2026"
+  },
+  {
+    "nombre": "Maratón de Córdoba",
+    "distancia": "42k",
+    "ciudad": "Córdoba",
+    "rating": 4.6,
+    "anio": 2026,
+    "fecha": "24-05-2026"
+  },
+  {
+    "nombre": "21K de Córdoba",
+    "distancia": "21k",
+    "ciudad": "Córdoba",
+    "rating": 4.6,
+    "anio": 2026,
+    "fecha": "30-08-2026"
+  },
+  {
+    "nombre": "Champa Ultra Race",
+    "distancia": "50k",
+    "ciudad": "San Javier (Córdoba)",
+    "rating": 4.9,
+    "anio": 2026,
+    "fecha": "06-06-2026"
+  },
+  {
+    "nombre": "Valhöll Ultra Trail",
+    "distancia": "50k",
+    "ciudad": "Villa General Belgrano (Córdoba)",
+    "rating": 4.9,
+    "anio": 2026,
+    "fecha": "08-05-2026"
+  },
+  {
+    "nombre": "42K Rosario",
+    "distancia": "42k",
+    "ciudad": "Rosario (Santa Fe)",
+    "rating": 4.5,
+    "anio": 2026,
+    "fecha": "21-06-2026"
+  },
+  {
+    "nombre": "Media Maratón de Rosario",
+    "distancia": "21k",
+    "ciudad": "Rosario (Santa Fe)",
+    "rating": 4.7,
+    "anio": 2026,
+    "fecha": "13-09-2026"
+  },
+  {
+    "nombre": "Maratón A Pampa Traviesa",
+    "distancia": "42k",
+    "ciudad": "Santa Rosa (La Pampa)",
+    "rating": 4.6,
+    "anio": 2026,
+    "fecha": "19-04-2026"
+  },
+  {
+    "nombre": "Patagonia Run",
+    "distancia": "42k",
+    "ciudad": "San Martín de los Andes (Neuquén)",
+    "rating": 5.0,
+    "anio": 2026,
+    "fecha": "09-04-2026"
+  },
+  {
+    "nombre": "ASICS K42",
+    "distancia": "42k",
+    "ciudad": "Villa La Angostura (Neuquén)",
+    "rating": 4.9,
+    "anio": 2026,
+    "fecha": "14-11-2026"
+  },
+  {
+    "nombre": "Trail del Viento",
+    "distancia": "42k",
+    "ciudad": "Andacollo (Neuquén)",
+    "rating": 4.7,
+    "anio": 2026,
+    "fecha": "05-12-2026"
+  },
+  {
+    "nombre": "Ultra Trail Bariloche",
+    "distancia": "50k",
+    "ciudad": "Bariloche (Río Negro)",
+    "rating": 4.9,
+    "anio": 2026,
+    "fecha": "28-02-2026"
+  },
+  {
+    "nombre": "Maratón Nocturna de General Roca",
+    "distancia": "10k",
+    "ciudad": "General Roca (Río Negro)",
+    "rating": 4.4,
+    "anio": 2026,
+    "fecha": "16-01-2026"
+  },
+  {
+    "nombre": "Ultra Fitz Roy",
+    "distancia": "42k",
+    "ciudad": "El Chaltén (Santa Cruz)",
+    "rating": 4.9,
+    "anio": 2026,
+    "fecha": "21-02-2026"
+  },
+  {
+    "nombre": "Ushuaia Trail Race",
+    "distancia": "42k",
+    "ciudad": "Ushuaia (Tierra del Fuego)",
+    "rating": 4.8,
+    "anio": 2026,
+    "fecha": "07-02-2026"
+  },
+  {
+    "nombre": "Max Race Puerto Madryn",
+    "distancia": "21k",
+    "ciudad": "Puerto Madryn (Chubut)",
+    "rating": 4.5,
+    "anio": 2026,
+    "fecha": "22-03-2026"
+  },
+  {
+    "nombre": "Maratón Internacional de San Juan",
+    "distancia": "42k",
+    "ciudad": "San Juan",
+    "rating": 4.5,
+    "anio": 2026,
+    "fecha": "18-10-2026"
+  },
+  {
+    "nombre": "Desafío Punta Negra",
+    "distancia": "21k",
+    "ciudad": "Dique Punta Negra (San Juan)",
+    "rating": 4.6,
+    "anio": 2026,
+    "fecha": "19-07-2026"
+  },
+  {
+    "nombre": "Maratón de San Luis",
+    "distancia": "42k",
+    "ciudad": "San Luis",
+    "rating": 4.4,
+    "anio": 2026,
+    "fecha": "25-08-2026"
+  },
+  {
+    "nombre": "Merlo Trail Ultra",
+    "distancia": "42k",
+    "ciudad": "Merlo (San Luis)",
+    "rating": 4.7,
+    "anio": 2026,
+    "fecha": "11-10-2026"
+  },
+  {
+    "nombre": "Maratón Internacional de Formosa",
+    "distancia": "42k",
+    "ciudad": "Formosa",
+    "rating": 4.3,
+    "anio": 2026,
+    "fecha": "12-04-2026"
+  },
+  {
+    "nombre": "Ultra Corrientes",
+    "distancia": "42k",
+    "ciudad": "Corrientes",
+    "rating": 4.3,
+    "anio": 2026,
+    "fecha": "16-08-2026"
+  },
+  {
+    "nombre": "Oberá Trail",
+    "distancia": "30k",
+    "ciudad": "Oberá (Misiones)",
+    "rating": 4.5,
+    "anio": 2026,
+    "fecha": "05-07-2026"
+  },
+  {
+    "nombre": "Cruce de Salto Grande",
+    "distancia": "50k",
+    "ciudad": "Concordia (Entre Ríos)",
+    "rating": 4.6,
+    "anio": 2026,
+    "fecha": "20-06-2026"
+  },
+  {
+    "nombre": "Maratón de San Fernando",
+    "distancia": "10k",
+    "ciudad": "Resistencia (Chaco)",
+    "rating": 4.2,
+    "anio": 2026,
+    "fecha": "01-02-2026"
+  },
+  {
+    "nombre": "Raid de los Andes",
+    "distancia": "42k",
+    "ciudad": "Purmamarca (Jujuy)",
+    "rating": 4.9,
+    "anio": 2026,
+    "fecha": "01-05-2026"
+  },
+  {
+    "nombre": "Media Maratón de Salta",
+    "distancia": "21k",
+    "ciudad": "Salta",
+    "rating": 4.6,
+    "anio": 2026,
+    "fecha": "14-06-2026"
+  },
+  {
+    "nombre": "21K Yerba Buena",
+    "distancia": "21k",
+    "ciudad": "Yerba Buena (Tucumán)",
+    "rating": 4.5,
+    "anio": 2026,
+    "fecha": "19-07-2026"
+  },
+  {
+    "nombre": "Los 4 Elementos Trail",
+    "distancia": "42k",
+    "ciudad": "Tafí del Valle (Tucumán)",
+    "rating": 4.7,
+    "anio": 2026,
+    "fecha": "08-11-2026"
+  },
+  {
+    "nombre": "Trail Run Olta",
+    "distancia": "21k",
+    "ciudad": "Olta (La Rioja)",
+    "rating": 4.4,
+    "anio": 2026,
+    "fecha": "06-09-2026"
+  },
+  {
+    "nombre": "Maratón Aniversario de Santiago del Estero",
+    "distancia": "21k",
+    "ciudad": "Santiago del Estero",
+    "rating": 4.3,
+    "anio": 2026,
+    "fecha": "25-07-2026"
+  },
+  {
+    "nombre": "Desafío Fiambalá Desert Trail",
+    "distancia": "50k",
+    "ciudad": "Fiambalá (Catamarca)",
+    "rating": 4.8,
+    "anio": 2026,
+    "fecha": "23-05-2026"
+  }
 ]
