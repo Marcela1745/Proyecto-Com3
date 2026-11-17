@@ -1,450 +1,919 @@
 [
-  {
-    "nombre": "Maratón Internacional de Buenos Aires",
-    "distancia": "42k",
-    "ciudad": "CABA (Argentina)",
-    "rating": 4.9,
-    "anio": 2026
-  },
-  {
-    "nombre": "Media Maratón de Buenos Aires",
-    "distancia": "21k",
-    "ciudad": "CABA (Argentina)",
-    "rating": 4.8,
-    "anio": 2026
-  },
-  {
-    "nombre": "10K San Silvestre Buenos Aires",
-    "distancia": "10k",
-    "ciudad": "CABA (Argentina)",
-    "rating": 4.2,
-    "anio": 2026
-  },
-  {
-    "nombre": "Maratón Internacional de la Bandera",
-    "distancia": "42k",
-    "ciudad": "Rosario (Argentina)",
-    "rating": 4.7,
-    "anio": 2026
-  },
-  {
-    "nombre": "Media Maratón de Rosario",
-    "distancia": "21k",
-    "ciudad": "Rosario (Argentina)",
-    "rating": 4.6,
-    "anio": 2026
-  },
-  {
-    "nombre": "Maratón de Mar del Plata",
-    "distancia": "42k",
-    "ciudad": "Mar del Plata (Argentina)",
-    "rating": 4.6,
-    "anio": 2026
-  },
-  {
-    "nombre": "Media Maratón de Mar del Plata",
-    "distancia": "21k",
-    "ciudad": "Mar del Plata (Argentina)",
-    "rating": 4.7,
-    "anio": 2026
-  },
-  {
-    "nombre": "Maratón Internacional de Mendoza",
-    "distancia": "42k",
-    "ciudad": "Mendoza (Argentina)",
-    "rating": 4.7,
-    "anio": 2026
-  },
-  {
-    "nombre": "Media Maratón de Mendoza",
-    "distancia": "21k",
-    "ciudad": "Mendoza (Argentina)",
-    "rating": 4.6,
-    "anio": 2026
-  },
-  {
-    "nombre": "Maratón Nocturna de Mendoza",
-    "distancia": "10k",
-    "ciudad": "Mendoza (Argentina)",
-    "rating": 4.5,
-    "anio": 2026
-  },
-  {
-    "nombre": "Maratón de Córdoba",
-    "distancia": "42k",
-    "ciudad": "Córdoba (Argentina)",
-    "rating": 4.4,
-    "anio": 2026
-  },
-  {
-    "nombre": "21K de Córdoba",
-    "distancia": "21k",
-    "ciudad": "Córdoba (Argentina)",
-    "rating": 4.6,
-    "anio": 2026
-  },
-  {
-    "nombre": "Patagonia Run",
-    "distancia": "42k",
-    "ciudad": "San Martín de los Andes (Argentina)",
-    "rating": 4.9,
-    "anio": 2026
-  },
-  {
-    "nombre": "Ultra Trail Bariloche",
-    "distancia": "50k",
-    "ciudad": "Bariloche (Argentina)",
-    "rating": 4.9,
-    "anio": 2026
-  },
-  {
-    "nombre": "Vuelta al Lago Nahuel Huapi",
-    "distancia": "21k",
-    "ciudad": "Bariloche (Argentina)",
-    "rating": 4.7,
-    "anio": 2026
-  },
-  {
-    "nombre": "Maratón del Desierto",
-    "distancia": "15k",
-    "ciudad": "Pinamar (Argentina)",
-    "rating": 4.3,
-    "anio": 2026
-  },
-  {
-    "nombre": "Carrera UnAB 5K",
-    "distancia": "5k",
-    "ciudad": "Almirante Brown (Argentina)",
-    "rating": 4.7,
-    "anio": 2026
-  },
-  {
-    "nombre": "Media Maratón de Salta",
-    "distancia": "21k",
-    "ciudad": "Salta (Argentina)",
-    "rating": 4.5,
-    "anio": 2026
-  },
-  {
-    "nombre": "Maratón del Fin del Mundo",
-    "distancia": "42k",
-    "ciudad": "Ushuaia (Argentina)",
-    "rating": 4.8,
-    "anio": 2026
-  },
-  {
-    "nombre": "A Pampa Travesía",
-    "distancia": "21k",
-    "ciudad": "Santa Rosa (Argentina)",
-    "rating": 4.3,
-    "anio": 2026
-  },
-  {
-    "nombre": "Maratón Comodoro Corre",
-    "distancia": "10k",
-    "ciudad": "Comodoro Rivadavia (Argentina)",
-    "rating": 4.2,
-    "anio": 2026
-  },
-  {
-    "nombre": "Trail de los Alerces",
-    "distancia": "42k",
-    "ciudad": "Esquel (Argentina)",
-    "rating": 4.8,
-    "anio": 2026
-  },
-  {
-    "nombre": "Media Maratón de Tucumán",
-    "distancia": "21k",
-    "ciudad": "San Miguel de Tucumán (Argentina)",
-    "rating": 4.4,
-    "anio": 2026
-  },
-  {
-    "nombre": "Maratón de San Juan",
-    "distancia": "42k",
-    "ciudad": "San Juan (Argentina)",
-    "rating": 4.3,
-    "anio": 2026
-  },
-  {
-    "nombre": "Media Maratón de Paraná",
-    "distancia": "21k",
-    "ciudad": "Paraná (Argentina)",
-    "rating": 4.5,
-    "anio": 2026
-  },
-  {
-    "nombre": "Maratón de Boston",
-    "distancia": "42k",
-    "ciudad": "Boston (EE.UU.)",
-    "rating": 5.0,
-    "anio": 2026
-  },
-  {
-    "nombre": "Maratón de Nueva York",
-    "distancia": "42k",
-    "ciudad": "Nueva York (EE.UU.)",
-    "rating": 4.9,
-    "anio": 2026
-  },
-  {
-    "nombre": "Maratón de Chicago",
-    "distancia": "42k",
-    "ciudad": "Chicago (EE.UU.)",
-    "rating": 4.8,
-    "anio": 2026
-  },
-  {
-    "nombre": "Maratón de Los Ángeles",
-    "distancia": "42k",
-    "ciudad": "Los Ángeles (EE.UU.)",
-    "rating": 4.7,
-    "anio": 2026
-  },
-  {
-    "nombre": "Maratón de Londres",
-    "distancia": "42k",
-    "ciudad": "Londres (Reino Unido)",
-    "rating": 4.9,
-    "anio": 2026
-  },
-  {
-    "nombre": "Maratón de Mánchester",
-    "distancia": "42k",
-    "ciudad": "Mánchester (Reino Unido)",
-    "rating": 4.7,
-    "anio": 2026
-  },
-  {
-    "nombre": "Media Maratón de Edimburgo",
-    "distancia": "21k",
-    "ciudad": "Edimburgo (Reino Unido)",
-    "rating": 4.6,
-    "anio": 2026
-  },
-  {
-    "nombre": "Maratón de Berlín",
-    "distancia": "42k",
-    "ciudad": "Berlín (Alemania)",
-    "rating": 5.0,
-    "anio": 2026
-  },
-  {
-    "nombre": "Maratón de Frankfurt",
-    "distancia": "42k",
-    "ciudad": "Frankfurt (Alemania)",
-    "rating": 4.7,
-    "anio": 2026
-  },
-  {
-    "nombre": "Maratón de Hamburgo",
-    "distancia": "42k",
-    "ciudad": "Hamburgo (Alemania)",
-    "rating": 4.6,
-    "anio": 2026
-  },
-  {
-    "nombre": "Maratón de Tokio",
-    "distancia": "42k",
-    "ciudad": "Tokio (Japón)",
-    "rating": 4.8,
-    "anio": 2026
-  },
-  {
-    "nombre": "Maratón de Osaka",
-    "distancia": "42k",
-    "ciudad": "Osaka (Japón)",
-    "rating": 4.7,
-    "anio": 2026
-  },
-  {
-    "nombre": "Maratón de Nagoya",
-    "distancia": "42k",
-    "ciudad": "Nagoya (Japón)",
-    "rating": 4.6,
-    "anio": 2026
-  },
-  {
-    "nombre": "Maratón de París",
-    "distancia": "42k",
-    "ciudad": "París (Francia)",
-    "rating": 4.7,
-    "anio": 2026
-  },
-  {
-    "nombre": "Maratón de Niza-Cannes",
-    "distancia": "42k",
-    "ciudad": "Niza (Francia)",
-    "rating": 4.6,
-    "anio": 2026
-  },
-  {
-    "nombre": "Maratón de Valencia",
-    "distancia": "42k",
-    "ciudad": "Valencia (España)",
-    "rating": 4.8,
-    "anio": 2026
-  },
-  {
-    "nombre": "Maratón de Madrid",
-    "distancia": "42k",
-    "ciudad": "Madrid (España)",
-    "rating": 4.6,
-    "anio": 2026
-  },
-  {
-    "nombre": "Maratón de Barcelona",
-    "distancia": "42k",
-    "ciudad": "Barcelona (España)",
-    "rating": 4.7,
-    "anio": 2026
-  },
-  {
-    "nombre": "Maratón de Roma",
-    "distancia": "42k",
-    "ciudad": "Roma (Italia)",
-    "rating": 4.6,
-    "anio": 2026
-  },
-  {
-    "nombre": "Maratón de Milán",
-    "distancia": "42k",
-    "ciudad": "Milán (Italia)",
-    "rating": 4.5,
-    "anio": 2026
-  },
-  {
-    "nombre": "Maratón de Florencia",
-    "distancia": "42k",
-    "ciudad": "Florencia (Italia)",
-    "rating": 4.7,
-    "anio": 2026
-  },
-  {
-    "nombre": "Maratón de Ámsterdam",
-    "distancia": "42k",
-    "ciudad": "Ámsterdam (Países Bajos)",
-    "rating": 4.6,
-    "anio": 2026
-  },
-  {
-    "nombre": "Maratón de Róterdam",
-    "distancia": "42k",
-    "ciudad": "Róterdam (Países Bajos)",
-    "rating": 4.7,
-    "anio": 2026
-  },
-  {
-    "nombre": "Maratón de Sídney",
-    "distancia": "42k",
-    "ciudad": "Sídney (Australia)",
-    "rating": 4.7,
-    "anio": 2026
-  },
-  {
-    "nombre": "Maratón de Melbourne",
-    "distancia": "42k",
-    "ciudad": "Melbourne (Australia)",
-    "rating": 4.6,
-    "anio": 2026
-  },
-  {
-    "nombre": "Maratón de Río de Janeiro",
-    "distancia": "42k",
-    "ciudad": "Río de Janeiro (Brasil)",
-    "rating": 4.5,
-    "anio": 2026
-  },
-  {
-    "nombre": "Maratón de São Paulo",
-    "distancia": "42k",
-    "ciudad": "São Paulo (Brasil)",
-    "rating": 4.4,
-    "anio": 2026
-  },
-  {
-    "nombre": "Maratón de Santiago",
-    "distancia": "42k",
-    "ciudad": "Santiago (Chile)",
-    "rating": 4.6,
-    "anio": 2026
-  },
-  {
-    "nombre": "Maratón de Montevideo",
-    "distancia": "42k",
-    "ciudad": "Montevideo (Uruguay)",
-    "rating": 4.4,
-    "anio": 2026
-  },
-  {
-    "nombre": "Maratón de Ciudad de México",
-    "distancia": "42k",
-    "ciudad": "Ciudad de México (México)",
-    "rating": 4.5,
-    "anio": 2026
-  },
-  {
-    "nombre": "Maratón de Seúl",
-    "distancia": "42k",
-    "ciudad": "Seúl (Corea del Sur)",
-    "rating": 4.5,
-    "anio": 2026
-  },
-  {
-    "nombre": "Maratón de Toronto",
-    "distancia": "42k",
-    "ciudad": "Toronto (Canadá)",
-    "rating": 4.5,
-    "anio": 2026
-  },
-  {
-    "nombre": "Maratón de Ottawa",
-    "distancia": "42k",
-    "ciudad": "Ottawa (Canadá)",
-    "rating": 4.4,
-    "anio": 2026
-  },
-  {
-    "nombre": "Maratón de Dubái",
-    "distancia": "42k",
-    "ciudad": "Dubái (EAU)",
-    "rating": 4.4,
-    "anio": 2026
-  },
-  {
-    "nombre": "Maratón de Ciudad del Cabo",
-    "distancia": "42k",
-    "ciudad": "Ciudad del Cabo (Sudáfrica)",
-    "rating": 4.4,
-    "anio": 2026
-  },
-  {
-    "nombre": "Maratón de Viena",
-    "distancia": "42k",
-    "ciudad": "Viena (Austria)",
-    "rating": 4.6,
-    "anio": 2026
-  },
-  {
-    "nombre": "Maratón de Praga",
-    "distancia": "42k",
-    "ciudad": "Praga (República Checa)",
-    "rating": 4.7,
-    "anio": 2026
-  },
-  {
-    "nombre": "Maratón de Atenas",
-    "distancia": "42k",
-    "ciudad": "Atenas (Grecia)",
-    "rating": 4.8,
-    "anio": 2026
-  },
-  {
-    "nombre": "Maratón de Estambul",
-    "distancia": "42k",
-    "ciudad": "Estambul (Turquía)",
-    "rating": 4.5,
-    "anio": 2026
-  }
+    {
+        "nombre": "Maraton de Boston",
+        "distancia": "42K",
+        "ciudad": "Boston, Estados Unidos",
+        "rating": 4.9,
+        "fecha": "2026-04-20"
+    },
+    {
+        "nombre": "Maraton de Nueva York",
+        "distancia": "42K",
+        "ciudad": "Nueva York, Estados Unidos",
+        "rating": 5.0,
+        "fecha": "2026-11-01"
+    },
+    {
+        "nombre": "Maraton de Londres",
+        "distancia": "42K",
+        "ciudad": "Londres, Reino Unido",
+        "rating": 4.9,
+        "fecha": "2026-04-26"
+    },
+    {
+        "nombre": "Maraton de Berlin",
+        "distancia": "42K",
+        "ciudad": "Berlin, Alemania",
+        "rating": 5.0,
+        "fecha": "2026-09-27"
+    },
+    {
+        "nombre": "Maraton de Chicago",
+        "distancia": "42K",
+        "ciudad": "Chicago, Estados Unidos",
+        "rating": 4.8,
+        "fecha": "2026-10-11"
+    },
+    {
+        "nombre": "Maraton de Tokio",
+        "distancia": "42K",
+        "ciudad": "Tokio, Japon",
+        "rating": 4.9,
+        "fecha": "2026-03-01"
+    },
+    {
+        "nombre": "Maraton de Sídney",
+        "distancia": "42K",
+        "ciudad": "Sídney, Australia",
+        "rating": 4.7,
+        "fecha": "2026-08-30"
+    },
+    {
+        "nombre": "Maraton Internacional de Buenos Aires",
+        "distancia": "42K",
+        "ciudad": "Buenos Aires, Argentina",
+        "rating": 4.8,
+        "fecha": "2026-09-20"
+    },
+    {
+        "nombre": "Media Maraton de Buenos Aires",
+        "distancia": "21K",
+        "ciudad": "Buenos Aires, Argentina",
+        "rating": 4.9,
+        "fecha": "2026-08-23"
+    },
+    {
+        "nombre": "Maraton de Mar del Plata",
+        "distancia": "42K",
+        "ciudad": "Mar del Plata, Argentina",
+        "rating": 4.6,
+        "fecha": "2026-11-15"
+    },
+    {
+        "nombre": "Media Maraton de Rosario",
+        "distancia": "21K",
+        "ciudad": "Rosario, Argentina",
+        "rating": 4.7,
+        "fecha": "2026-05-10"
+    },
+    {
+        "nombre": "Maraton de Rosario 42K",
+        "distancia": "42K",
+        "ciudad": "Rosario, Argentina",
+        "rating": 4.7,
+        "fecha": "2026-06-28"
+    },
+    {
+        "nombre": "Maraton Internacional de Mendoza",
+        "distancia": "42K",
+        "ciudad": "Mendoza, Argentina",
+        "rating": 4.7,
+        "fecha": "2026-04-26"
+    },
+    {
+        "nombre": "21K de Cordoba",
+        "distancia": "21K",
+        "ciudad": "Cordoba, Argentina",
+        "rating": 4.6,
+        "fecha": "2026-06-21"
+    },
+    {
+        "nombre": "Maraton de Cordoba Capital",
+        "distancia": "42K",
+        "ciudad": "Cordoba, Argentina",
+        "rating": 4.5,
+        "fecha": "2026-07-05"
+    },
+    {
+        "nombre": "Patagonia Run Ultra Trail",
+        "distancia": "Ultra Trail",
+        "ciudad": "San Martin de los Andes, Argentina",
+        "rating": 4.9,
+        "fecha": "2026-04-11"
+    },
+    {
+        "nombre": "Ultra K42 de Villa La Angostura",
+        "distancia": "Ultra Trail",
+        "ciudad": "Villa La Angostura, Argentina",
+        "rating": 4.8,
+        "fecha": "2026-11-07"
+    },
+    {
+        "nombre": "Maraton de Usuahia",
+        "distancia": "42K",
+        "ciudad": "Usuahia, Argentina",
+        "rating": 4.7,
+        "fecha": "2026-03-14"
+    },
+    {
+        "nombre": "10K Ushuaia Fin del Mundo",
+        "distancia": "10K",
+        "ciudad": "Ushuaia, Argentina",
+        "rating": 4.8,
+        "fecha": "2026-12-13"
+    },
+    {
+        "nombre": "Media Maraton de San Juan",
+        "distancia": "21K",
+        "ciudad": "San Juan, Argentina",
+        "rating": 4.5,
+        "fecha": "2026-07-19"
+    },
+    {
+        "nombre": "10K Ciudad de La Plata",
+        "distancia": "10K",
+        "ciudad": "La Plata, Argentina",
+        "rating": 4.4,
+        "fecha": "2026-11-22"
+    },
+    {
+        "nombre": "Maraton de Salta",
+        "distancia": "42K",
+        "ciudad": "Salta, Argentina",
+        "rating": 4.6,
+        "fecha": "2026-08-09"
+    },
+    {
+        "nombre": "Correcaminata Parque Sur",
+        "distancia": "10K",
+        "ciudad": "Lomas de Zamora, Argentina",
+        "rating": 4.3,
+        "fecha": "2026-12-06"
+    },
+    {
+        "nombre": "Trail Corto Sierras Chicas",
+        "distancia": "Trail Corto",
+        "ciudad": "Cordoba, Argentina",
+        "rating": 4.3,
+        "fecha": "2026-09-13"
+    },
+    {
+        "nombre": "10K Nocturna Pinamar",
+        "distancia": "10K",
+        "ciudad": "Pinamar, Argentina",
+        "rating": 4.4,
+        "fecha": "2026-01-24"
+    },
+    {
+        "nombre": "Cross Country Tandil",
+        "distancia": "Trail Corto",
+        "ciudad": "Tandil, Argentina",
+        "rating": 4.7,
+        "fecha": "2026-10-18"
+    },
+    {
+        "nombre": "Maraton de Corrientes",
+        "distancia": "42K",
+        "ciudad": "Corrientes, Argentina",
+        "rating": 4.3,
+        "fecha": "2026-06-14"
+    },
+    {
+        "nombre": "Media Maraton de Tucuman",
+        "distancia": "21K",
+        "ciudad": "San Miguel de Tucuman, Argentina",
+        "rating": 4.4,
+        "fecha": "2026-07-05"
+    },
+    {
+        "nombre": "Maraton de Neuquen",
+        "distancia": "42K",
+        "ciudad": "Neuquen, Argentina",
+        "rating": 4.5,
+        "fecha": "2026-09-06"
+    },
+    {
+        "nombre": "Ultra Fuego Trail Catamarca",
+        "distancia": "Ultra Trail",
+        "ciudad": "Catamarca, Argentina",
+        "rating": 4.7,
+        "fecha": "2026-08-16"
+    },
+    {
+        "nombre": "Maraton de San Luis",
+        "distancia": "42K",
+        "ciudad": "San Luis, Argentina",
+        "rating": 4.4,
+        "fecha": "2026-10-04"
+    },
+    {
+        "nombre": "10K de Bariloche",
+        "distancia": "10K",
+        "ciudad": "San Carlos de Bariloche, Argentina",
+        "rating": 4.8,
+        "fecha": "2026-03-22"
+    },
+    {
+        "nombre": "Media Maraton de Santa Fe",
+        "distancia": "21K",
+        "ciudad": "Santa Fe, Argentina",
+        "rating": 4.5,
+        "fecha": "2026-05-24"
+    },
+    {
+        "nombre": "Maraton de Comodoro Rivadavia",
+        "distancia": "42K",
+        "ciudad": "Comodoro Rivadavia, Argentina",
+        "rating": 4.2,
+        "fecha": "2026-02-22"
+    },
+    {
+        "nombre": "Trail de las Sierras de los Padres",
+        "distancia": "Trail Corto",
+        "ciudad": "Mar del Plata, Argentina",
+        "rating": 4.6,
+        "fecha": "2026-04-12"
+    },
+    {
+        "nombre": "Maraton Ciudad de Parana",
+        "distancia": "42K",
+        "ciudad": "Parana, Argentina",
+        "rating": 4.3,
+        "fecha": "2026-06-28"
+    },
+    {
+        "nombre": "21K de Resistencia",
+        "distancia": "21K",
+        "ciudad": "Resistencia, Argentina",
+        "rating": 4.2,
+        "fecha": "2026-08-30"
+    },
+    {
+        "nombre": "Maraton de Formosa",
+        "distancia": "42K",
+        "ciudad": "Formosa, Argentina",
+        "rating": 4.1,
+        "fecha": "2026-05-31"
+    },
+    {
+        "nombre": "Ultra Trail Aconcagua",
+        "distancia": "Ultra Trail",
+        "ciudad": "Mendoza, Argentina",
+        "rating": 4.9,
+        "fecha": "2026-02-14"
+    },
+    {
+        "nombre": "Media Maraton de Jujuy",
+        "distancia": "21K",
+        "ciudad": "San Salvador de Jujuy, Argentina",
+        "rating": 4.4,
+        "fecha": "2026-07-26"
+    },
+    {
+        "nombre": "Maraton de La Pampa",
+        "distancia": "42K",
+        "ciudad": "Santa Rosa, Argentina",
+        "rating": 4.5,
+        "fecha": "2026-04-05"
+    },
+    {
+        "nombre": "Trail Copina-Pintos",
+        "distancia": "Trail Corto",
+        "ciudad": "Cordoba, Argentina",
+        "rating": 4.6,
+        "fecha": "2026-05-17"
+    },
+    {
+        "nombre": "Maraton de Santiago del Estero",
+        "distancia": "42K",
+        "ciudad": "Santiago del Estero, Argentina",
+        "rating": 4.3,
+        "fecha": "2026-07-12"
+    },
+    {
+        "nombre": "Media Maraton de Posadas",
+        "distancia": "21K",
+        "ciudad": "Posadas, Misiones, Argentina",
+        "rating": 4.5,
+        "fecha": "2026-08-16"
+    },
+    {
+        "nombre": "10K de Villa Gesell",
+        "distancia": "10K",
+        "ciudad": "Villa Gesell, Argentina",
+        "rating": 4.4,
+        "fecha": "2026-01-18"
+    },
+    {
+        "nombre": "Trail de los Alerces",
+        "distancia": "Ultra Trail",
+        "ciudad": "Esquel, Chubut, Argentina",
+        "rating": 4.8,
+        "fecha": "2026-02-21"
+    },
+    {
+        "nombre": "Maraton de la Ciudad de Mexico",
+        "distancia": "42K",
+        "ciudad": "Ciudad de Mexico, Mexico",
+        "rating": 4.6,
+        "fecha": "2026-08-30"
+    },
+    {
+        "nombre": "Maraton de Santiago",
+        "distancia": "42K",
+        "ciudad": "Santiago, Chile",
+        "rating": 4.7,
+        "fecha": "2026-04-26"
+    },
+    {
+        "nombre": "Maraton de Sao Paulo",
+        "distancia": "42K",
+        "ciudad": "Sao Paulo, Brasil",
+        "rating": 4.5,
+        "fecha": "2026-04-12"
+    },
+    {
+        "nombre": "Maraton de Rio de Janeiro",
+        "distancia": "42K",
+        "ciudad": "Rio de Janeiro, Brasil",
+        "rating": 4.8,
+        "fecha": "2026-06-07"
+    },
+    {
+        "nombre": "Maraton de Bogota",
+        "distancia": "42K",
+        "ciudad": "Bogota, Colombia",
+        "rating": 4.7,
+        "fecha": "2026-07-26"
+    },
+    {
+        "nombre": "Maraton de Lima",
+        "distancia": "42K",
+        "ciudad": "Lima, Peru",
+        "rating": 4.6,
+        "fecha": "2026-05-24"
+    },
+    {
+        "nombre": "Maraton de Montevideo",
+        "distancia": "42K",
+        "ciudad": "Montevideo, Uruguay",
+        "rating": 4.5,
+        "fecha": "2026-05-03"
+    },
+    {
+        "nombre": "Maraton de Asuncion",
+        "distancia": "42K",
+        "ciudad": "Asuncion, Paraguay",
+        "rating": 4.4,
+        "fecha": "2026-08-23"
+    },
+    {
+        "nombre": "Maraton de Medellin",
+        "distancia": "42K",
+        "ciudad": "Medellin, Colombia",
+        "rating": 4.7,
+        "fecha": "2026-09-06"
+    },
+    {
+        "nombre": "Maraton de Guayaquil",
+        "distancia": "42K",
+        "ciudad": "Guayaquil, Ecuador",
+        "rating": 4.3,
+        "fecha": "2026-10-04"
+    },
+    {
+        "nombre": "Ultra Paine",
+        "distancia": "Ultra Trail",
+        "ciudad": "Patagonia, Chile",
+        "rating": 4.9,
+        "fecha": "2026-09-26"
+    },
+    {
+        "nombre": "Jungle Marathon",
+        "distancia": "Ultra Trail",
+        "ciudad": "Amazonas, Brasil",
+        "rating": 4.8,
+        "fecha": "2026-10-08"
+    },
+    {
+        "nombre": "Maraton de Bogota 21K",
+        "distancia": "21K",
+        "ciudad": "Bogota, Colombia",
+        "rating": 4.6,
+        "fecha": "2026-07-26"
+    },
+    {
+        "nombre": "Maraton de Quito",
+        "distancia": "42K",
+        "ciudad": "Quito, Ecuador",
+        "rating": 4.5,
+        "fecha": "2026-06-07"
+    },
+    {
+        "nombre": "Maraton de Panama",
+        "distancia": "42K",
+        "ciudad": "Ciudad de Panama, Panama",
+        "rating": 4.5,
+        "fecha": "2026-11-29"
+    },
+    {
+        "nombre": "Maraton de San Jose",
+        "distancia": "42K",
+        "ciudad": "San Jose, Costa Rica",
+        "rating": 4.6,
+        "fecha": "2026-12-06"
+    },
+    {
+        "nombre": "Maraton de La Habana (Marabana)",
+        "distancia": "42K",
+        "ciudad": "La Habana, Cuba",
+        "rating": 4.4,
+        "fecha": "2026-11-15"
+    },
+    {
+        "nombre": "Maraton de San Juan Puerto Rico",
+        "distancia": "42K",
+        "ciudad": "San Juan, Puerto Rico",
+        "rating": 4.5,
+        "fecha": "2026-11-01"
+    },
+    {
+        "nombre": "Maraton de Monterrey",
+        "distancia": "42K",
+        "ciudad": "Monterrey, Mexico",
+        "rating": 4.6,
+        "fecha": "2026-12-13"
+    },
+    {
+        "nombre": "Maraton de Guadalajara",
+        "distancia": "42K",
+        "ciudad": "Guadalajara, Mexico",
+        "rating": 4.5,
+        "fecha": "2026-11-08"
+    },
+    {
+        "nombre": "Ultra Fiord",
+        "distancia": "Ultra Trail",
+        "ciudad": "Patagonia, Chile",
+        "rating": 4.9,
+        "fecha": "2026-04-18"
+    },
+    {
+        "nombre": "Maraton de Paris",
+        "distancia": "42K",
+        "ciudad": "Paris, Francia",
+        "rating": 4.8,
+        "fecha": "2026-04-12"
+    },
+    {
+        "nombre": "Maraton de Roma",
+        "distancia": "42K",
+        "ciudad": "Roma, Italia",
+        "rating": 4.6,
+        "fecha": "2026-03-22"
+    },
+    {
+        "nombre": "Maraton de Amsterdam",
+        "distancia": "42K",
+        "ciudad": "Amsterdam, Paises Bajos",
+        "rating": 4.7,
+        "fecha": "2026-10-18"
+    },
+    {
+        "nombre": "Maraton de Valencia",
+        "distancia": "42K",
+        "ciudad": "Valencia, Espana",
+        "rating": 4.9,
+        "fecha": "2026-12-06"
+    },
+    {
+        "nombre": "Maraton de Madrid",
+        "distancia": "42K",
+        "ciudad": "Madrid, Espana",
+        "rating": 4.6,
+        "fecha": "2026-04-26"
+    },
+    {
+        "nombre": "Maraton de Barcelona",
+        "distancia": "42K",
+        "ciudad": "Barcelona, Espana",
+        "rating": 4.8,
+        "fecha": "2026-03-15"
+    },
+    {
+        "nombre": "Maraton de Viena",
+        "distancia": "42K",
+        "ciudad": "Viena, Austria",
+        "rating": 4.7,
+        "fecha": "2026-04-19"
+    },
+    {
+        "nombre": "Maraton de Praga",
+        "distancia": "42K",
+        "ciudad": "Praga, Republica Checa",
+        "rating": 4.8,
+        "fecha": "2026-05-03"
+    },
+    {
+        "nombre": "Maraton de Atenas",
+        "distancia": "42K",
+        "ciudad": "Atenas, Grecia",
+        "rating": 4.9,
+        "fecha": "2026-11-08"
+    },
+    {
+        "nombre": "Maraton de Frankfurt",
+        "distancia": "42K",
+        "ciudad": "Frankfurt, Alemania",
+        "rating": 4.8,
+        "fecha": "2026-10-25"
+    },
+    {
+        "nombre": "Maraton de Dublin",
+        "distancia": "42K",
+        "ciudad": "Dublin, Irlanda",
+        "rating": 4.7,
+        "fecha": "2026-10-25"
+    },
+    {
+        "nombre": "Maraton de Copenhague",
+        "distancia": "42K",
+        "ciudad": "Copenhague, Dinamarca",
+        "rating": 4.6,
+        "fecha": "2026-05-10"
+    },
+    {
+        "nombre": "Maraton de Estocolmo",
+        "distancia": "42K",
+        "ciudad": "Estocolmo, Suecia",
+        "rating": 4.7,
+        "fecha": "2026-05-30"
+    },
+    {
+        "nombre": "Maraton de Budapest",
+        "distancia": "42K",
+        "ciudad": "Budapest, Hungria",
+        "rating": 4.6,
+        "fecha": "2026-10-11"
+    },
+    {
+        "nombre": "Ultra Trail Mont Blanc (UTMB)",
+        "distancia": "Ultra Trail",
+        "ciudad": "Chamonix, Francia",
+        "rating": 5.0,
+        "fecha": "2026-08-28"
+    },
+    {
+        "nombre": "Spartathlon",
+        "distancia": "Ultra Trail",
+        "ciudad": "Atenas a Esparta, Grecia",
+        "rating": 5.0,
+        "fecha": "2026-09-25"
+    },
+    {
+        "nombre": "Zermatt Marathon",
+        "distancia": "42K",
+        "ciudad": "Zermatt, Suiza",
+        "rating": 4.9,
+        "fecha": "2026-07-04"
+    },
+    {
+        "nombre": "Maraton de Roma Ostia",
+        "distancia": "21K",
+        "ciudad": "Roma, Italia",
+        "rating": 4.6,
+        "fecha": "2026-03-01"
+    },
+    {
+        "nombre": "Maraton de Sevilla",
+        "distancia": "42K",
+        "ciudad": "Sevilla, Espana",
+        "rating": 4.9,
+        "fecha": "2026-02-15"
+    },
+    {
+        "nombre": "Maraton de Rotterdam",
+        "distancia": "42K",
+        "ciudad": "Rotterdam, Paises Bajos",
+        "rating": 4.8,
+        "fecha": "2026-04-12"
+    },
+    {
+        "nombre": "Maraton de Zurich",
+        "distancia": "42K",
+        "ciudad": "Zurich, Suiza",
+        "rating": 4.7,
+        "fecha": "2026-04-19"
+    },
+    {
+        "nombre": "Maraton de Varsovia",
+        "distancia": "42K",
+        "ciudad": "Varsovia, Polonia",
+        "rating": 4.6,
+        "fecha": "2026-09-27"
+    },
+    {
+        "nombre": "Maraton de Lisboa",
+        "distancia": "42K",
+        "ciudad": "Lisboa, Portugal",
+        "rating": 4.7,
+        "fecha": "2026-10-11"
+    },
+    {
+        "nombre": "Maraton de Oporto",
+        "distancia": "42K",
+        "ciudad": "Oporto, Portugal",
+        "rating": 4.6,
+        "fecha": "2026-11-08"
+    },
+    {
+        "nombre": "Maraton de Helsinki",
+        "distancia": "42K",
+        "ciudad": "Helsinki, Finlandia",
+        "rating": 4.5,
+        "fecha": "2026-08-22"
+    },
+    {
+        "nombre": "Maraton de Oslo",
+        "distancia": "42K",
+        "ciudad": "Oslo, Noruega",
+        "rating": 4.6,
+        "fecha": "2026-09-19"
+    },
+    {
+        "nombre": "Maraton de Reikiavik",
+        "distancia": "42K",
+        "ciudad": "Reikiavik, Islandia",
+        "rating": 4.8,
+        "fecha": "2026-08-22"
+    },
+    {
+        "nombre": "Maraton de Edimburgo",
+        "distancia": "42K",
+        "ciudad": "Edimburgo, Reino Unido",
+        "rating": 4.7,
+        "fecha": "2026-05-24"
+    },
+    {
+        "nombre": "Maraton de Manchester",
+        "distancia": "42K",
+        "ciudad": "Manchester, Reino Unido",
+        "rating": 4.7,
+        "fecha": "2026-04-19"
+    },
+    {
+        "nombre": "Maraton de Estambul",
+        "distancia": "42K",
+        "ciudad": "Estambul, Turquia",
+        "rating": 4.7,
+        "fecha": "2026-11-01"
+    },
+    {
+        "nombre": "Maraton de Milan",
+        "distancia": "42K",
+        "ciudad": "Milan, Italia",
+        "rating": 4.7,
+        "fecha": "2026-04-05"
+    },
+    {
+        "nombre": "Maraton de Florencia",
+        "distancia": "42K",
+        "ciudad": "Florencia, Italia",
+        "rating": 4.8,
+        "fecha": "2026-11-29"
+    },
+    {
+        "nombre": "Maraton de Valencia Media",
+        "distancia": "21K",
+        "ciudad": "Valencia, Espana",
+        "rating": 4.9,
+        "fecha": "2026-10-25"
+    },
+    {
+        "nombre": "Maraton de Seul",
+        "distancia": "42K",
+        "ciudad": "Seul, Corea del Sur",
+        "rating": 4.7,
+        "fecha": "2026-03-15"
+    },
+    {
+        "nombre": "Maraton de Dubai",
+        "distancia": "42K",
+        "ciudad": "Dubai, Emiratos Arabes Unidos",
+        "rating": 4.5,
+        "fecha": "2026-01-11"
+    },
+    {
+        "nombre": "Maraton de Osaka",
+        "distancia": "42K",
+        "ciudad": "Osaka, Japon",
+        "rating": 4.8,
+        "fecha": "2026-02-22"
+    },
+    {
+        "nombre": "Maraton de Pekin",
+        "distancia": "42K",
+        "ciudad": "Pekin, China",
+        "rating": 4.5,
+        "fecha": "2026-11-01"
+    },
+    {
+        "nombre": "Maraton de Hong Kong",
+        "distancia": "42K",
+        "ciudad": "Hong Kong, China",
+        "rating": 4.6,
+        "fecha": "2026-01-18"
+    },
+    {
+        "nombre": "Maraton de Mumbai",
+        "distancia": "42K",
+        "ciudad": "Mumbai, India",
+        "rating": 4.4,
+        "fecha": "2026-01-18"
+    },
+    {
+        "nombre": "Maraton de Marrakech",
+        "distancia": "42K",
+        "ciudad": "Marrakech, Marruecos",
+        "rating": 4.5,
+        "fecha": "2026-01-25"
+    },
+    {
+        "nombre": "Comrades Marathon",
+        "distancia": "Ultra Trail",
+        "ciudad": "Durban, Sudafrica",
+        "rating": 4.9,
+        "fecha": "2026-06-14"
+    },
+    {
+        "nombre": "Maraton de Ciudad del Cabo",
+        "distancia": "42K",
+        "ciudad": "Ciudad del Cabo, Sudafrica",
+        "rating": 4.7,
+        "fecha": "2026-10-18"
+    },
+    {
+        "nombre": "Maraton de Melbourne",
+        "distancia": "42K",
+        "ciudad": "Melbourne, Australia",
+        "rating": 4.6,
+        "fecha": "2026-10-11"
+    },
+    {
+        "nombre": "Maraton de Auckland",
+        "distancia": "42K",
+        "ciudad": "Auckland, Nueva Zelanda",
+        "rating": 4.6,
+        "fecha": "2026-11-01"
+    },
+    {
+        "nombre": "Maraton de Beirut",
+        "distancia": "42K",
+        "ciudad": "Beirut, Libano",
+        "rating": 4.5,
+        "fecha": "2026-11-08"
+    },
+    {
+        "nombre": "Maraton de Tel Aviv",
+        "distancia": "42K",
+        "ciudad": "Tel Aviv, Israel",
+        "rating": 4.6,
+        "fecha": "2026-02-27"
+    },
+    {
+        "nombre": "Maraton de Singapur",
+        "distancia": "42K",
+        "ciudad": "Singapur, Singapur",
+        "rating": 4.6,
+        "fecha": "2026-12-06"
+    },
+    {
+        "nombre": "Maraton de Bangkok",
+        "distancia": "42K",
+        "ciudad": "Bangkok, Tailandia",
+        "rating": 4.4,
+        "fecha": "2026-11-15"
+    },
+    {
+        "nombre": "Maraton de Kuala Lumpur",
+        "distancia": "42K",
+        "ciudad": "Kuala Lumpur, Malasia",
+        "rating": 4.5,
+        "fecha": "2026-10-04"
+    },
+    {
+        "nombre": "Maraton de Taipei",
+        "distancia": "42K",
+        "ciudad": "Taipei, Taiwan",
+        "rating": 4.6,
+        "fecha": "2026-12-20"
+    },
+    {
+        "nombre": "Maraton de Manila",
+        "distancia": "42K",
+        "ciudad": "Manila, Filipinas",
+        "rating": 4.3,
+        "fecha": "2026-10-11"
+    },
+    {
+        "nombre": "Maraton de Yakarta",
+        "distancia": "42K",
+        "ciudad": "Yakarta, Indonesia",
+        "rating": 4.4,
+        "fecha": "2026-10-25"
+    },
+    {
+        "nombre": "Ultra Gobi",
+        "distancia": "Ultra Trail",
+        "ciudad": "Desierto de Gobi, China",
+        "rating": 4.9,
+        "fecha": "2026-10-01"
+    },
+    {
+        "nombre": "Maraton de Kyoto",
+        "distancia": "42K",
+        "ciudad": "Kyoto, Japon",
+        "rating": 4.8,
+        "fecha": "2026-02-15"
+    },
+    {
+        "nombre": "Maraton de Los Angeles",
+        "distancia": "42K",
+        "ciudad": "Los Angeles, Estados Unidos",
+        "rating": 4.7,
+        "fecha": "2026-03-08"
+    },
+    {
+        "nombre": "Maraton de Toronto",
+        "distancia": "42K",
+        "ciudad": "Toronto, Canada",
+        "rating": 4.7,
+        "fecha": "2026-10-18"
+    },
+    {
+        "nombre": "Maraton de Vancouver",
+        "distancia": "42K",
+        "ciudad": "Vancouver, Canada",
+        "rating": 4.8,
+        "fecha": "2026-05-03"
+    },
+    {
+        "nombre": "Maraton de Honolulu",
+        "distancia": "42K",
+        "ciudad": "Honolulu, Estados Unidos",
+        "rating": 4.8,
+        "fecha": "2026-12-13"
+    },
+    {
+        "nombre": "Maraton de Las Vegas",
+        "distancia": "42K",
+        "ciudad": "Las Vegas, Estados Unidos",
+        "rating": 4.5,
+        "fecha": "2026-02-22"
+    },
+    {
+        "nombre": "Badwater Ultramarathon",
+        "distancia": "Ultra Trail",
+        "ciudad": "Valle de la Muerte, Estados Unidos",
+        "rating": 4.9,
+        "fecha": "2026-07-20"
+    },
+    {
+        "nombre": "Western States Endurance Run",
+        "distancia": "Ultra Trail",
+        "ciudad": "California, Estados Unidos",
+        "rating": 5.0,
+        "fecha": "2026-06-27"
+    },
+    {
+        "nombre": "Leadville Trail 100",
+        "distancia": "Ultra Trail",
+        "ciudad": "Colorado, Estados Unidos",
+        "rating": 4.9,
+        "fecha": "2026-08-22"
+    },
+    {
+        "nombre": "Maraton de Ottawa",
+        "distancia": "42K",
+        "ciudad": "Ottawa, Canada",
+        "rating": 4.7,
+        "fecha": "2026-05-24"
+    },
+    {
+        "nombre": "Maraton de Houston",
+        "distancia": "42K",
+        "ciudad": "Houston, Estados Unidos",
+        "rating": 4.8,
+        "fecha": "2026-01-18"
+    }
 ]

@@ -23,7 +23,7 @@ def cargar_datos():
         datos = json.load(f)
     maratones = []
     for d in datos:
-        maratones.append(Maraton(d["nombre"], d["distancia"], d["ciudad"], d["rating"], d["anio"]))
+        maratones.append(Maraton(d["nombre"], d["distancia"], d["ciudad"], d["rating"], d["fecha"]))
     return maratones
 
 # 1. Búsqueda Secuencial

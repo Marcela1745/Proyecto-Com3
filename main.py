@@ -7,6 +7,7 @@ from estructuras.arbol_general import ArbolGeneral
 from estructuras.heap import MaxHeapMaratones
 from estructuras.grafobfs import GrafoBFS
 from estructuras.grafodfs import GrafoDFS
+from estructuras.dijkstra import GrafoDijkstra  # <-- Módulo independiente de Dijkstra
 
 
 def normalizar(texto):
@@ -23,7 +24,7 @@ def cargar_datos():
     maratones = []
     for d in datos:
         maratones.append(
-            Maraton(d["nombre"], d["distancia"], d["ciudad"], d["rating"], d["anio"])
+            Maraton(d["nombre"], d["distancia"], d["ciudad"], d["rating"], d["fecha"])
         )
     return maratones
 
@@ -47,7 +48,7 @@ def construir_arbol_categorias():
 
 def mostrar_menu():
     print("\n" + "=" * 55)
-    print("      CORRER MÁS - SISTEMA DE RECOMENDACIONES")
+    print("   CORRER MÁS - SISTEMA DE RECOMENDACIONES")
     print("=" * 55)
     print(" --- BÚSQUEDAS Y JERARQUÍAS ---")
     print("1. Buscar maratón (Árbol BST)")
@@ -57,9 +58,11 @@ def mostrar_menu():
     print("4. Ver Top de Mejores Maratones (Estructura Heap)")
     print("5. Explorar red por cercanía (Grafo BFS)")
     print("6. Explorar red en profundidad (Grafo DFS)")
+    print("\n --- OPTIMIZACIÓN ---")
+    print("7. Calcular ruta óptima de entrenamiento (Dijkstra)")
     print("\n --- GESTIÓN BÁSICA ---")
-    print("7. Listar todas las maratones")
-    print("8. Filtrar maratones por distancia")
+    print("8. Listar todas las maratones")
+    print("9. Filtrar maratones por distancia")
     print("0. Salir")
     print("-" * 55)
 
@@ -138,6 +141,23 @@ def explorar_grafo_dfs(maratones):
         print(f"  {paso}. {nodo}")
 
 
+def calcular_camino_minimo_dijkstra():
+    print("\n--- CAMINO MÍNIMO Y OPTIMIZACIÓN (DIJKSTRA) ---")
+    red = GrafoDijkstra()
+    red.agregar_arista("Circuito_Costanera", "Parque_Sur", 2.5)
+    red.agregar_arista("Circuito_Costanera", "Plaza_Central", 1.8)
+    red.agregar_arista("Parque_Sur", "Pista_Atletismo", 3.0)
+    red.agregar_arista("Plaza_Central", "Pista_Atletismo", 1.2)
+    
+    origen = "Circuito_Costanera"
+    destino = "Pista_Atletismo"
+    camino, costo = red.obtener_camino_minimo(origen, destino)
+    
+    print(f"Ruta óptima desde '{origen}' hasta '{destino}':")
+    print(" -> ".join(camino))
+    print(f"Costo / Distancia total acumulada: {costo} km")
+
+
 def listar(maratones):
     print("\n--- Listado Completo de Maratones ---")
     for i, m in enumerate(maratones, 1):
@@ -186,8 +206,10 @@ def main():
         elif opcion == "6":
             explorar_grafo_dfs(maratones)
         elif opcion == "7":
-            listar(maratones)
+            calcular_camino_minimo_dijkstra()
         elif opcion == "8":
+            listar(maratones)
+        elif opcion == "9":
             filtrar(maratones)
         elif opcion == "0":
             print("\n¡Gracias por utilizar CORRER MÁS!")
