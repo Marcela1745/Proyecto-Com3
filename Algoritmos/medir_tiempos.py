@@ -14,16 +14,20 @@ from estructuras.grafobfs import GrafoBFS
 from estructuras.grafodfs import GrafoDFS
 
 def cargar_datos():
-    # Intenta cargar desde la carpeta raíz o la carpeta actual
-    ruta_json = "Maraton.json"
-    if not os.path.exists(ruta_json):
-        ruta_json = os.path.join(os.path.dirname(__file__), "..", "Maraton.json")
-        
-    with open(ruta_json, "r", encoding="utf-8") as f:
+    with open("Maraton.json", "r", encoding="utf-8") as f:
         datos = json.load(f)
     maratones = []
     for d in datos:
-        maratones.append(Maraton(d["nombre"], d["distancia"], d["ciudad"], d["rating"], d["fecha"]))
+        anio_o_fecha = d.get("anio", d.get("fecha"))
+        maratones.append(
+            Maraton(
+                d["nombre"],
+                d["distancia"],
+                d["ciudad"],
+                d["rating"],
+                anio_o_fecha,
+            )
+        )
     return maratones
 
 # 1. Búsqueda Secuencial

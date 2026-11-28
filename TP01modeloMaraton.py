@@ -1,10 +1,10 @@
 class Maraton:
     def __init__(self, nombre, distancia, ciudad, rating, fecha):
-        self.nombre = nombre
-        self.distancia = distancia
-        self.ciudad = ciudad
-        self.rating = rating
-        self.fecha = fecha
+        self._nombre = nombre
+        self._distancia = distancia
+        self._ciudad = ciudad
+        self._rating = rating
+        self._fecha = fecha
 
     
 
@@ -28,6 +28,8 @@ class Maraton:
     def anio(self):
         return self._fecha
 
-def __str__(self):
-        return f"{self.nombre} ({self.distancia}) - {self.ciudad} | Fecha: {self.fecha} | Rating: ⭐ {self.rating}"
+    def __str__(self):
+        return f"{self.nombre} ({self.distancia}) - {self.ciudad} | Fecha: {self._fecha} | Rating: ⭐ {self.rating}"
+    
+    
     

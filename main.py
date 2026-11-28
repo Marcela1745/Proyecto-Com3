@@ -23,8 +23,15 @@ def cargar_datos():
         datos = json.load(f)
     maratones = []
     for d in datos:
+        anio_o_fecha = d.get("anio", d.get("fecha"))
         maratones.append(
-            Maraton(d["nombre"], d["distancia"], d["ciudad"], d["rating"], d["fecha"])
+            Maraton(
+                d["nombre"],
+                d["distancia"],
+                d["ciudad"],
+                d["rating"],
+                anio_o_fecha,
+            )
         )
     return maratones
 
@@ -165,15 +172,27 @@ def listar(maratones):
 
 
 def filtrar(maratones):
-    distancia = input("Distancia a filtrar (ej: 10k, 21k, 42k): ").strip().lower()
-    print(f"\n--- Maratones filtradas para {distancia} ---")
+    entrada = input("Distancia a filtrar (ej: 10k, 21k, 42k, Ultra Trail, Trail Corto): ").strip()
+    if not entrada:
+        print("❌ Debe ingresar una distancia.")
+        return
+
+    entrada_norm = normalizar(entrada)
+    if entrada_norm.isdigit():
+        objetivo = f"{entrada_norm}k"
+    else:
+        objetivo = entrada_norm
+
+    print(f"\n--- Maratones filtradas para '{entrada}' ---")
     encontradas = False
     for m in maratones:
-        if distancia in m.distancia.lower():
+        dist_norm = normalizar(m.distancia)
+        if dist_norm == objetivo or objetivo in dist_norm:
             print(f" -> {m}")
             encontradas = True
+
     if not encontradas:
-        print(f"❌ No se encontraron maratones para la distancia {distancia}.")
+        print(f"❌ No se encontraron maratones para la distancia '{entrada}'.")
 
 
 def main():

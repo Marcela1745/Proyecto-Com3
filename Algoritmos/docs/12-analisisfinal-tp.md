@@ -1,4 +1,5 @@
-Introducción: Evolución y Alcance del Proyecto
+Introducción: Evolución y Alcance del Proyecto.
+
 En la instancia inicial del proyecto, el objetivo principal fue diseñar un sistema de recomendaciones enfocado en el ámbito nacional, estructurado con una base de datos de (aproximadamente 40 maratones de Argentina) y utilizando modelos básicos de objetos.
 Sin embargo, a medida que avanzamos en la cursada y fuimos incorporando nuevas estructuras de datos avanzadas —tales como Árboles BST y AVL, Árboles Generales, Grafos (BFS y DFS), Heaps (Colas de Prioridad) y Algoritmos de Camino Mínimo (Dijkstra)— comprendí que estas herramientas alcanzan su máximo potencial y justificación técnica cuando operan sobre un volumen de datos mucho mayor y más diverso.
 Por este motivo, decidí rediseñar el proyecto hacia un alcance internacional. Actualmente, el sistema procesa un conjunto de datos masivo y actualizado que abarca maratones tanto de todo el país como de los circuitos más importantes del mundo. Esto convierte a "CORRER MÁS" en una plataforma útil tanto para corredores amateurs que buscan informarse sobre carreras cercanas, como para atletas de élite que planifican competencias internacionales.
@@ -20,6 +21,6 @@ Definición de "Costo": El peso de las aristas representa la distancia geográfi
 Justificación del Algoritmo: Se seleccionó Dijkstra debido a que el grafo es pesado con aristas de valores estrictamente positivos, permitiendo hallar la ruta óptima de menor costo acumulado desde un origen dado.Complejidad: Presenta una complejidad temporal eficiente de O(|E|log|V|) al utilizar colas de prioridad con heapq.
 . Análisis de Rendimiento y Tiempos (Benchmark)Se implementó un módulo independiente de medición de tiempos (time) para contrastar empíricamente la eficiencia teórica de la búsqueda secuencial (O(N)) frente a las estructuras indexadas y balanceadas (O(log N)), demostrando el rendimiento superior de los árboles y heaps a medida que el volumen de datos (N) escala.
 
-3. Conclusión
+-Conclusión
 La integración modular del proyecto —con un menú principal interactivo (main.py), un script independiente de métricas de rendimiento, y cada estructura aislada en su propia librería y respaldada mediante control de versiones en Git/GitHub— permitió cumplir rigurosamente con todos los lineamientos y especificaciones técnicas de la cátedra, consolidando un software robusto, escalable y de alta eficiencia algorítmica.
 
